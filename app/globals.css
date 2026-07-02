@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --foam: #f7fbf8;
+  --tile: #dcefee;
+  --aqua: #49b8bd;
+  --deep-aqua: #167b83;
+  --coral: #f47f64;
+  --sage: #9fbd83;
+  --ink: #172b2c;
+  --muted: #5d7172;
+  --line: rgba(23, 43, 44, 0.14);
+  --shadow: 0 22px 60px rgba(23, 43, 44, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background:
+    linear-gradient(180deg, rgba(73, 184, 189, 0.08), transparent 420px),
+    var(--foam);
+  color: var(--ink);
+  font-family: "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

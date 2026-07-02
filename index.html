@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>宠物洗护预约 | 澄澈宠物护理</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="澄澈宠物护理首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>澄澈宠物护理</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#services">套餐</a>
+        <a href="#environment">环境</a>
+        <a href="#care">流程</a>
+        <a href="#booking">预约</a>
+        <a href="#location">地址</a>
+      </nav>
+      <a class="nav-action" href="tel:400-816-0826">400-816-0826</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/pet-grooming-hero.png"
+          alt="明亮洗护室里，一只刚洗完的小型犬裹着柔软毛巾"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">猫犬友好 · 分龄洗护 · 可预约到店</p>
+          <h1 id="hero-title"><span>宠物洗护</span><span>预约</span></h1>
+          <p class="hero-copy">
+            从皮毛评估、温和清洁到吹干梳理，一次洗护只做一件事：让毛孩子干净、放松、带着好闻的蓬松感回家。
+          </p>
+          <div class="hero-actions" aria-label="主要操作">
+            <a class="button primary" href="#booking">立即预约</a>
+            <a class="button secondary" href="#services">查看套餐</a>
+          </div>
+        </div>
+        <div class="hero-ticket" aria-label="今日可预约信息">
+          <span>今日余位</span>
+          <strong>6</strong>
+          <span>18:30 前可送洗</span>
+        </div>
+      </section>
+
+      <section class="quick-strip" aria-label="服务亮点">
+        <div>
+          <strong>一宠一浴巾</strong>
+          <span>清洗、烘干、消毒分区管理</span>
+        </div>
+        <div>
+          <strong>低噪吹干</strong>
+          <span>怕风、怕声宠物可分段安抚</span>
+        </div>
+        <div>
+          <strong>皮毛记录</strong>
+          <span>结块、皮屑、耳道状态当日反馈</span>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <p class="eyebrow">Wash menu</p>
+          <h2 id="services-title">按状态选套餐，不按焦虑加价</h2>
+          <p>
+            价格按体型和毛量细分，到店评估后确认。所有套餐都包含基础健康观察和洗后护理建议。
+          </p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card featured">
+            <div class="card-topline">
+              <span>推荐</span>
+              <span>约 70 分钟</span>
+            </div>
+            <h3>蓬松净洗</h3>
+            <p>适合日常清洁、轻微打结、换季掉毛。含温和沐浴、护毛素、吹干梳开、脚底毛修整。</p>
+            <div class="price"><span>¥</span>128 起</div>
+          </article>
+          <article class="service-card">
+            <div class="card-topline">
+              <span>猫咪友好</span>
+              <span>约 90 分钟</span>
+            </div>
+            <h3>静音猫洗</h3>
+            <p>减少等候和噪音刺激，分步清洁、毛巾吸水、低风速吹干，适合敏感猫和首次洗护。</p>
+            <div class="price"><span>¥</span>168 起</div>
+          </article>
+          <article class="service-card">
+            <div class="card-topline">
+              <span>深层护理</span>
+              <span>约 110 分钟</span>
+            </div>
+            <h3>皮毛舒缓</h3>
+            <p>针对皮屑、油脂、异味和毛结，增加局部护理、开结梳理和洗后皮毛观察记录。</p>
+            <div class="price"><span>¥</span>198 起</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section environment-section" id="environment" aria-labelledby="environment-title">
+        <div class="section-heading">
+          <p class="eyebrow">Store environment</p>
+          <h2 id="environment-title">像高端护理空间一样安静、明亮、可视</h2>
+          <p>
+            接待、洗护、吹干护理分区独立，减少交叉干扰，也让主人更清楚每一步发生在哪里。
+          </p>
+        </div>
+        <div class="environment-carousel" aria-label="店内环境轮播">
+          <div class="environment-track">
+            <article class="environment-slide is-active" aria-label="接待等候区">
+              <img
+                src="assets/store-environment-reception.png"
+                alt="中国高端宠物洗护店的接待与等候区，暖色石材前台、木质陈列和玻璃隔断"
+              />
+              <div class="environment-caption">
+                <span>01 / Reception</span>
+                <h3>接待等候区</h3>
+                <p>温润石材、木质陈列与半透玻璃，进店第一眼就把节奏放慢。</p>
+              </div>
+            </article>
+            <article class="environment-slide" aria-label="独立洗护区">
+              <img
+                src="assets/store-environment-wash.png"
+                alt="中国高端宠物洗护店的独立洗护区，玻璃洗浴间、专业浴缸和整洁护理台"
+              />
+              <div class="environment-caption">
+                <span>02 / Wash suite</span>
+                <h3>独立洗护区</h3>
+                <p>玻璃分隔、止滑地面和专业洗护设备，让清洁流程更可控。</p>
+              </div>
+            </article>
+            <article class="environment-slide" aria-label="安静护理区">
+              <img
+                src="assets/store-environment-care.png"
+                alt="中国高端宠物洗护店的安静护理与吹干休息区，独立休息位和柔和灯光"
+              />
+              <div class="environment-caption">
+                <span>03 / Calm care</span>
+                <h3>安静护理区</h3>
+                <p>低噪吹干、柔和灯光和独立休息位，照顾敏感宠物的恢复时间。</p>
+              </div>
+            </article>
+          </div>
+          <button class="carousel-button previous" type="button" aria-label="查看上一张店内环境">‹</button>
+          <button class="carousel-button next" type="button" aria-label="查看下一张店内环境">›</button>
+          <div class="carousel-dots" aria-label="选择店内环境图片">
+            <button class="is-active" type="button" aria-label="查看接待等候区"></button>
+            <button type="button" aria-label="查看独立洗护区"></button>
+            <button type="button" aria-label="查看安静护理区"></button>
+          </div>
+        </div>
+      </section>
+      <section class="care-band" id="care" aria-labelledby="care-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Care route</p>
+          <h2 id="care-title">从进店到回家，每一步都能看见</h2>
+        </div>
+        <ol class="care-steps">
+          <li>
+            <span>01</span>
+            <h3>入店评估</h3>
+            <p>查看皮肤、耳道、指甲、毛结和情绪状态，先确认能否安全洗护。</p>
+          </li>
+          <li>
+            <span>02</span>
+            <h3>温和清洁</h3>
+            <p>按毛质选择清洁产品，眼鼻耳避水处理，敏感宠物缩短单次站台时间。</p>
+          </li>
+          <li>
+            <span>03</span>
+            <h3>吹干梳理</h3>
+            <p>低噪风箱和手吹配合，重点处理腋下、腹部、尾根等容易潮湿的位置。</p>
+          </li>
+          <li>
+            <span>04</span>
+            <h3>洗后反馈</h3>
+            <p>拍照记录，说明掉毛、结块、皮肤异常和下次建议间隔。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section assurance" aria-labelledby="assurance-title">
+        <div>
+          <p class="eyebrow">Why us</p>
+          <h2 id="assurance-title">把“干净”做成可复查的护理</h2>
+        </div>
+        <div class="assurance-list">
+          <article>
+            <h3>用品可追溯</h3>
+            <p>浴巾、梳具、剪刀和台面按场次消毒，清洁记录每日更新。</p>
+          </article>
+          <article>
+            <h3>拒绝强行完成</h3>
+            <p>明显应激、皮肤破损、疑似疾病会暂停服务并建议就医。</p>
+          </article>
+          <article>
+            <h3>透明计价</h3>
+            <p>大面积开结、特殊护理会先说明时长和费用，再由主人确认。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="booking-section" id="booking" aria-labelledby="booking-title">
+        <div class="booking-copy">
+          <p class="eyebrow">Book a bath</p>
+          <h2 id="booking-title">预约一次不赶时间的洗护</h2>
+          <p>
+            留下宠物信息，我们会在 15 分钟内确认可预约时段。首次到店建议多预留 20 分钟做皮毛评估。
+          </p>
+          <div class="store-note">
+            <strong>营业时间</strong>
+            <span>周一至周日 10:00 - 21:00</span>
+          </div>
+        </div>
+        <form class="booking-form" aria-label="宠物洗护预约表单">
+          <label>
+            主人姓名
+            <input type="text" name="owner" placeholder="例如：李女士" />
+          </label>
+          <label>
+            联系电话
+            <input type="tel" name="phone" placeholder="用于确认预约" />
+          </label>
+          <label>
+            宠物类型
+            <select name="pet">
+              <option>小型犬</option>
+              <option>中大型犬</option>
+              <option>短毛猫</option>
+              <option>长毛猫</option>
+            </select>
+          </label>
+          <label>
+            期望时段
+            <input type="datetime-local" name="time" />
+          </label>
+          <label class="full">
+            需要特别说明
+            <textarea name="notes" rows="4" placeholder="怕吹风、皮肤敏感、毛结位置等"></textarea>
+          </label>
+          <p class="form-status full" aria-live="polite"></p>
+          <button class="button primary full" type="submit">提交预约</button>
+        </form>
+      </section>
+
+      <section class="location-section" id="location" aria-labelledby="location-title">
+        <div class="location-copy">
+          <p class="eyebrow">Store address</p>
+          <h2 id="location-title">到店前，先认准这只小爪印</h2>
+          <p>
+            门店在美的·翰林府-东区 6 幢附近，靠近武南中路与新平路交汇处。到楼下后沿着东区内侧小路走，看到清澈玻璃门和浅绿色招牌就是我们。
+          </p>
+          <address>
+            江苏省常州市武进区武南中路<br />
+            美的·翰林府-东区 6 幢附近
+          </address>
+        </div>
+        <div class="pet-map" role="img" aria-label="清新宠物店风格地图，标记门店在美的翰林府东区六幢附近">
+          <svg viewBox="0 0 760 440" focusable="false" aria-hidden="true">
+            <defs>
+              <pattern id="mapDots" width="28" height="28" patternUnits="userSpaceOnUse">
+                <circle cx="4" cy="4" r="1.5" fill="#c7e9e5" opacity="0.65" />
+              </pattern>
+            </defs>
+            <rect width="760" height="440" rx="24" fill="#f3fbf7" />
+            <rect width="760" height="440" fill="url(#mapDots)" />
+
+            <path class="map-river" d="M-20 350 C105 326 208 374 338 350 S575 332 790 352 L790 456 L-20 456 Z" />
+            <path class="map-park" d="M510 26 h220 a20 20 0 0 1 20 20 v98 a20 20 0 0 1 -20 20 h-186 c-32 0 -58 -26 -58 -58 v-56 a24 24 0 0 1 24 -24 Z" />
+            <path class="map-neighborhood" d="M315 164 C402 132 500 148 566 198 C606 229 625 276 609 320 C583 391 477 395 391 366 C306 338 262 279 276 224 C283 196 296 175 315 164 Z" />
+
+            <path class="map-road major vertical" d="M288 -20 C300 74 277 156 286 238 C296 318 306 374 286 460" />
+            <path class="map-road major horizontal" d="M-10 332 C128 330 210 350 316 336 C448 319 558 326 770 326" />
+            <path class="map-road minor" d="M342 178 C424 170 492 178 573 164" />
+            <path class="map-road minor" d="M344 238 C434 248 506 234 604 244" />
+            <path class="map-road minor" d="M366 298 C434 288 522 296 612 282" />
+            <path class="map-road minor" d="M112 96 C168 84 212 116 270 98" />
+            <path class="map-road minor" d="M76 250 C155 254 214 230 276 236" />
+
+            <g class="map-building" transform="translate(346 186)">
+              <rect x="0" y="0" width="78" height="38" rx="7" />
+              <text x="39" y="25">13~1幢</text>
+            </g>
+            <g class="map-building store-block" transform="translate(374 270)">
+              <rect x="0" y="0" width="70" height="38" rx="7" />
+              <text x="35" y="25">6幢</text>
+            </g>
+            <g class="map-building" transform="translate(486 250)">
+              <rect x="0" y="0" width="64" height="34" rx="7" />
+              <text x="32" y="23">5幢</text>
+            </g>
+            <g class="map-building" transform="translate(556 216)">
+              <rect x="0" y="0" width="66" height="34" rx="7" />
+              <text x="33" y="23">8幢</text>
+            </g>
+            <g class="map-building" transform="translate(572 112)">
+              <rect x="0" y="0" width="78" height="36" rx="7" />
+              <text x="39" y="24">15幢</text>
+            </g>
+
+            <text class="map-label road-label vertical-label" x="270" y="92">新平路</text>
+            <text class="map-label road-label" x="432" y="350">武南中路</text>
+            <text class="map-label river-label" x="374" y="396">武南河</text>
+            <text class="map-label place-label" x="488" y="206">美的·翰林府-东区</text>
+            <text class="map-label place-label small" x="548" y="80">武进区学府小学</text>
+
+            <path class="map-walk" d="M518 306 C486 292 448 286 411 287" />
+            <g class="store-pin" transform="translate(410 138)">
+              <path d="M0 0 C-33 0 -60 27 -60 60 C-60 101 -15 132 0 151 C15 132 60 101 60 60 C60 27 33 0 0 0 Z" />
+              <circle cx="-18" cy="50" r="10" />
+              <circle cx="0" cy="40" r="11" />
+              <circle cx="18" cy="50" r="10" />
+              <ellipse cx="0" cy="68" rx="24" ry="18" />
+              <text x="0" y="-14">澄澈宠物护理</text>
+            </g>
+          </svg>
+          <div class="map-caption">
+            <strong>门店位置</strong>
+            <span>美的·翰林府-东区 6 幢附近</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>澄澈宠物护理</span>
+      <span>江苏省常州市武进区武南中路，美的·翰林府-东区 6 幢附近</span>
+      <span>© 2026 ClearPaw Care</span>
+    </footer>
+      <script>
+      const environmentCarousel = document.querySelector(".environment-carousel");
+      const environmentSlides = [...document.querySelectorAll(".environment-slide")];
+      const environmentDots = [...document.querySelectorAll(".carousel-dots button")];
+      const previousEnvironment = document.querySelector(".carousel-button.previous");
+      const nextEnvironment = document.querySelector(".carousel-button.next");
+      let environmentIndex = 0;
+      let environmentTimer;
+
+      if (environmentCarousel && environmentSlides.length) {
+        const showEnvironment = (index) => {
+          environmentIndex = (index + environmentSlides.length) % environmentSlides.length;
+          environmentSlides.forEach((slide, slideIndex) => {
+            slide.classList.toggle("is-active", slideIndex === environmentIndex);
+          });
+          environmentDots.forEach((dot, dotIndex) => {
+            dot.classList.toggle("is-active", dotIndex === environmentIndex);
+          });
+        };
+
+        const startEnvironmentCarousel = () => {
+          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            return;
+          }
+          environmentTimer = window.setInterval(() => {
+            showEnvironment(environmentIndex + 1);
+          }, 5200);
+        };
+
+        const resetEnvironmentCarousel = () => {
+          window.clearInterval(environmentTimer);
+          startEnvironmentCarousel();
+        };
+
+        previousEnvironment.addEventListener("click", () => {
+          showEnvironment(environmentIndex - 1);
+          resetEnvironmentCarousel();
+        });
+
+        nextEnvironment.addEventListener("click", () => {
+          showEnvironment(environmentIndex + 1);
+          resetEnvironmentCarousel();
+        });
+
+        environmentDots.forEach((dot, index) => {
+          dot.addEventListener("click", () => {
+            showEnvironment(index);
+            resetEnvironmentCarousel();
+          });
+        });
+
+        environmentCarousel.addEventListener("mouseenter", () => window.clearInterval(environmentTimer));
+        environmentCarousel.addEventListener("mouseleave", startEnvironmentCarousel);
+        environmentCarousel.addEventListener("focusin", () => window.clearInterval(environmentTimer));
+        environmentCarousel.addEventListener("focusout", startEnvironmentCarousel);
+        startEnvironmentCarousel();
+      }
+      const bookingForm = document.querySelector(".booking-form");
+      const formStatus = document.querySelector(".form-status");
+
+      bookingForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        formStatus.textContent = "已收到预约信息，我们会尽快联系你确认时段。";
+        bookingForm.reset();
+      });
+    </script>
+  </body>
+</html>
+
+
+
